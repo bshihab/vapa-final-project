@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Oracle at Delphi — A Consultation in Five Stations</title>
+  <meta name="description" content="An interactive, source-cited simulation of a consultation at the Sanctuary of Apollo at Delphi, built from Herodotus, Plutarch, Pausanias and Strabo.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#reading">Skip to the reading pane</a>
+
+  <header class="topbar">
+    <div class="brand">
+      <canvas id="brand-title" class="pixel-heading" aria-label="The Oracle at Delphi"></canvas>
+      <span class="brand-sub">A consultation in five stations · CC 303 Introduction to Classical Mythology</span>
+    </div>
+    <nav class="topnav" aria-label="Main">
+      <button type="button" class="nav-btn" data-open="about">Thesis &amp; Method</button>
+      <button type="button" class="nav-btn" data-open="log">Journey Log <span id="log-count" class="count">0</span></button>
+      <button type="button" class="nav-btn nav-primary" data-open="works">Sources &amp; Works Cited</button>
+      <button type="button" class="nav-btn nav-icon" id="shot-toggle" aria-pressed="false" title="Screenshot mode (S): hides hints and hover outlines">Screenshot mode</button>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <section class="stage" aria-label="Sanctuary map">
+      <div class="canvas-wrap" id="canvas-wrap">
+        <canvas id="scene" aria-label="Pixel-art cross-section of the Sanctuary of Apollo at Delphi. Use the station buttons below or keys 1 to 5 to move."></canvas>
+        <div id="tooltip" class="tooltip" role="status" hidden></div>
+      </div>
+
+      <ol class="rail" id="rail" aria-label="Stations"></ol>
+
+      <div class="controls" aria-label="Consultation variables">
+        <fieldset class="seg" id="ctl-era">
+          <legend>Era <kbd>E</kbd></legend>
+        </fieldset>
+        <fieldset class="seg" id="ctl-pet">
+          <legend>Petitioner <kbd>P</kbd></legend>
+        </fieldset>
+        <fieldset class="seg" id="ctl-mode">
+          <legend>Delivery <kbd>M</kbd></legend>
+        </fieldset>
+        <label class="labels-toggle"><input type="checkbox" id="labels-toggle" checked> Canvas labels</label>
+      </div>
+      <p class="era-note" id="era-note"></p>
+    </section>
+
+    <section class="reading" id="reading" tabindex="-1" aria-live="polite" aria-label="Reading pane"></section>
+  </main>
+
+  <!-- Source inspection drawer -->
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="drawer-title" role="dialog">
+    <div class="drawer-head">
+      <h2 id="drawer-title">Source</h2>
+      <button type="button" class="close" data-close="drawer" aria-label="Close source">×</button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <!-- Modal dialogs -->
+  <div class="modal" id="modal-works" role="dialog" aria-modal="true" aria-labelledby="works-title" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="works-title">Sources &amp; Works Cited</h2>
+        <button type="button" class="close" data-close="works" aria-label="Close Works Cited">×</button>
+      </div>
+      <div class="modal-body" id="works-body"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-about" role="dialog" aria-modal="true" aria-labelledby="about-title" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="about-title">Thesis &amp; Method</h2>
+        <button type="button" class="close" data-close="about" aria-label="Close Thesis and Method">×</button>
+      </div>
+      <div class="modal-body" id="about-body"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-log" role="dialog" aria-modal="true" aria-labelledby="log-title" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="log-title">Journey Log</h2>
+        <button type="button" class="close" data-close="log" aria-label="Close Journey Log">×</button>
+      </div>
+      <div class="modal-body" id="log-body"></div>
+    </div>
+  </div>
+
+  <noscript><p class="noscript">This simulation needs JavaScript. All of its sources are also listed in docs/SOURCES.md.</p></noscript>
+
+  <script src="js/pixelfont.js"></script>
+  <script src="js/sources.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

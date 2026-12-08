@@ -1,0 +1,14 @@
+{
+  "name": "delphi-oracle-simulation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive, source-cited simulation of a consultation at the Sanctuary of Apollo at Delphi (CC 303 final project). Static site: no dependencies, no build step.",
+  "scripts": {
+    "build": "node tools/check.mjs",
+    "check": "node tools/check.mjs",
+    "verify-quotes": "node tools/verify-quotes.mjs",
+    "serve": "python3 -m http.server 8080",
+    "docs": "node tools/sources-doc.mjs"
+  },
+  "license": "UNLICENSED"
+}
