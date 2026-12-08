@@ -36,7 +36,7 @@ DELPHI.Scene = (function () {
     archaic: {
       sky: ['#7FB2D6', '#8CBADB', '#9DC5E0', '#B3D3E5', '#CBE0E7', '#E2EAE2'],
       far: '#8E98A6', farShade: '#7A8494', cloud: '#F6F6F0', cloudShade: '#D6DEE4',
-      tint: null, sceneLabel: 'SCENE: 480 BCE · DAWN'
+      tint: null, sceneLabel: 'DELPHI · DAWN'
     },
     roman: {
       sky: ['#3E4A78', '#5A5486', '#85628A', '#B06F7E', '#D98B6E', '#F2B98A'],
@@ -783,13 +783,13 @@ DELPHI.Scene = (function () {
     [[96, 163], [98, 163], [100, 163]].forEach(([x, y], i) => P(g, x, y, (Math.floor(t * 8) + i) % 2 ? '#F08A3A' : '#FFC85A'));
     // labels
     if (S.labels) {
-      PF.draw(g, S.era === 'archaic' ? 'ADYTON · 480 BCE' : 'ADYTON · C. 100 CE', 4, 4, C.parchment, 1, 'rgba(0,0,0,0.6)');
+      PF.draw(g, 'INSIDE THE TEMPLE', 4, 4, C.parchment, 1, 'rgba(0,0,0,0.6)');
       label(g, 'OMPHALOS', 70, 175, {});
       label(g, 'TRIPOD', 124, 175, {});
       label(g, 'GOLD APOLLO', 160, 82, {});
       label(g, 'YOUR SEAT', 262, 156, {});
       label(g, S.era === 'archaic' ? 'DELPHIAN' : 'PROPHETES', 182, 136, {});
-      label(g, 'IV. ADYTON', 160, H - 12, { box: true, color: C.goldLight });
+      label(g, DELPHI.STATIONS[3].pixel, 160, H - 12, { box: true, color: C.goldLight });
     }
     if (interactive) {
       [

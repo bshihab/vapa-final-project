@@ -5,7 +5,6 @@
  *
  * Downloads (once, into tools/.cache/, which is gitignored):
  *   - Perseus Digital Library TEI files from github.com/PerseusDL/canonical-greekLit
- *   - Bill Thayer's LacusCurtius transcriptions of the Loeb Suetonius and Diodorus
  *
  * A quotation passes if every fragment of it (split at editorial brackets such
  * as […] or [The Alcmeonidae]) occurs in the source text after normalising
@@ -32,16 +31,12 @@ const FILES = {
   'jones-strabo': [GH + 'tlg0099/tlg001/tlg0099.tlg001.perseus-eng3.xml'],
   'coleridge-eur': [GH + 'tlg0006/tlg010/tlg0006.tlg010.perseus-eng2.xml'],
   'smyth-aesch': [GH + 'tlg0085/tlg007/tlg0085.tlg007.perseus-eng2.xml'],
-  'lamb-plato': [GH + 'tlg0059/tlg022/tlg0059.tlg022.perseus-eng2.xml'],
-  'sherman-diod': [LACUS + 'Diodorus_Siculus/16B*.html'],
-  'rolfe-suet': [LACUS + 'Suetonius/12Caesars/Nero*.html', LACUS + 'Suetonius/12Caesars/Galba*.html']
+  'lamb-plato': [GH + 'tlg0059/tlg022/tlg0059.tlg022.perseus-eng2.xml']
 };
 
 /* Known misprints in the source transcriptions that the app corrects. */
 const CORRECTIONS = [
-  ['Heraeleitus', 'Heracleitus'],   // Plut. De Pyth. or. 404d (Perseus OCR)
-  ['wras overthrown', 'was overthrown'], // Plut. De Pyth. or. 400d
-  ['there j were', 'there were']    // Plut. De Pyth. or. 407d
+  ['Heraeleitus', 'Heracleitus']    // Plut. De Pyth. or. 404d (Perseus OCR)
 ];
 
 async function fetchCached(url) {

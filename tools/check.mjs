@@ -2,17 +2,17 @@
 /*
  * check.mjs — offline project check (`npm run build` / `npm run check`).
  *
- * There is no bundler: the site is plain HTML/CSS/JS served as-is. This script
- * is the build gate. It fails (exit 1) on any error and prints warnings, so
- * "zero warnings" is a real, checkable state.
+ * No bundler: the site is plain HTML/CSS/JS served as-is, so this script is the
+ * build gate. It exits 1 on any error and 2 on any warning.
  *
  *  1. Every [[citation]] and every source id used anywhere resolves.
- *  2. Every source has a bibliography entry, a cite, a quote, and a context note.
- *  3. Every station has primary-source badges; every scenario response cites sources.
- *  4. The rubric's nomenclature rules hold in the app's own text (not in quotations):
- *     no Roman divine names, no "the Greeks believed".
- *  5. Every local asset referenced by index.html exists, and every path is relative
- *     (so the site works from a GitHub Pages project subpath).
+ *  2. Every source has a bibliography entry, cite, quote, and context note.
+ *  3. Every close-reading phrase occurs word for word in the passage it annotates.
+ *  4. Nomenclature in the site's own text (not in quotations): no Roman divine
+ *     names, no "the Greeks believed".
+ *  5. Every modern work in Works Cited is cited in the text.
+ *  6. index.html loads only local files, by relative path.
+ *  7. No source is defined but never shown.
  */
 import { readFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -21,128 +21,93 @@ import vm from 'node:vm';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const errors = [], warnings = [];
+const ctx = {}; ctx.window = ctx; vm.createContext(ctx);
+for (const f of ['js/pixelfont.js', 'js/sources.js', 'js/content.js']) vm.runInContext(readFileSync(join(root, f), 'utf8'), ctx, { filename: f });
+const D = ctx.DELPHI, S = D.SOURCES, B = D.BIBLIOGRAPHY;
 
-const ctx = { window: {} };
-ctx.window = ctx; // browser-style global: window.DELPHI === DELPHI
-vm.createContext(ctx);
-for (const f of ['js/pixelfont.js', 'js/sources.js', 'js/content.js']) {
-  vm.runInContext(readFileSync(join(root, f), 'utf8'), ctx, { filename: f });
-}
-const D = ctx.DELPHI;
-const S = D.SOURCES, B = D.BIBLIOGRAPHY;
-
-/* 1–2: sources and bibliography */
+/* 1–2 */
 for (const [id, s] of Object.entries(S)) {
   for (const k of ['cite', 'author', 'work', 'date', 'bib', 'quote', 'context']) if (!s[k]) errors.push(`source ${id}: missing ${k}`);
   if (s.bib && !B[s.bib]) errors.push(`source ${id}: unknown bibliography key ${s.bib}`);
-  if (s.url && !/^https:\/\//.test(s.url)) warnings.push(`source ${id}: url is not https`);
 }
 for (const [k, b] of Object.entries(B)) {
   if (!['ancient', 'modern', 'digital'].includes(b.group)) errors.push(`bibliography ${k}: bad group`);
-  if (b.group === 'ancient' && (!b.abbr || !b.tr)) errors.push(`bibliography ${k}: ancient entry needs abbr and tr`);
+  if (b.group === 'ancient' && !b.tr) errors.push(`bibliography ${k}: ancient entry needs tr`);
 }
-
 const used = new Set();
-function scanText(where, text) {
-  for (const m of String(text).matchAll(/\[\[([^\]]+)\]\]/g)) {
-    used.add(m[1]);
-    if (!S[m[1]]) errors.push(`${where}: unknown citation [[${m[1]}]]`);
-  }
-}
-function needIds(where, ids) {
-  if (!Array.isArray(ids) || !ids.length) { errors.push(`${where}: no sources`); return; }
-  ids.forEach((id) => { used.add(id); if (!S[id]) errors.push(`${where}: unknown source ${id}`); });
-}
+const need = (where, id) => { used.add(id); if (!S[id]) errors.push(`${where}: unknown source ${id}`); };
 function walk(where, obj) {
-  if (typeof obj === 'string') return scanText(where, obj);
+  if (typeof obj === 'string') { for (const m of obj.matchAll(/\[\[([^\]]+)\]\]/g)) need(where, m[1]); return; }
   if (Array.isArray(obj)) return obj.forEach((v, i) => walk(`${where}[${i}]`, v));
   if (obj && typeof obj === 'object') for (const [k, v] of Object.entries(obj)) walk(`${where}.${k}`, v);
 }
+walk('PROJECT', D.PROJECT); walk('ANSWER', D.ANSWER); walk('STORIES', D.STORIES); walk('STATIONS', D.STATIONS);
 
-/* 3: stations and scenarios */
-D.STATIONS.forEach((st) => {
-  needIds(`station ${st.id} badges`, st.badges);
-  walk(`station ${st.id}`, st);
-  (st.monuments || []).forEach((m) => needIds(`station ${st.id} monument ${m.id}`, [m.source]));
-  for (const era of Object.keys(D.ERAS)) if (!st.era[era]) errors.push(`station ${st.id}: no note for era ${era}`);
-  for (const pet of Object.keys(D.PETITIONERS)) {
-    const n = st.pet[pet];
-    if (!n) errors.push(`station ${st.id}: no note for petitioner ${pet}`);
-    else if (typeof n === 'object') for (const era of Object.keys(D.ERAS)) if (!n[era]) errors.push(`station ${st.id}: petitioner ${pet} has no ${era} note`);
-  }
-});
+/* 3: close reading */
+function checkNotes(where, id, notes) {
+  need(where, id);
+  if (!S[id]) return;
+  (notes || []).forEach((n, i) => { if (!S[id].quote.includes(n.phrase)) errors.push(`${where} note ${i + 1}: phrase not found in ${id}: "${n.phrase.slice(0, 60)}"`); });
+}
 if (D.STATIONS.length !== 5) errors.push('expected 5 stations');
-for (const [era, byPet] of Object.entries(D.SCENARIOS)) {
-  for (const [pet, sc] of Object.entries(byPet)) {
-    const w = `scenario ${era}.${pet}`;
-    walk(w, sc);
-    needIds(`${w} question`, sc.questionSources);
-    for (const mode of Object.keys(D.MODES)) {
-      const r = sc[mode];
-      if (!r) { errors.push(`${w}: missing ${mode}`); continue; }
-      if (!['attested', 'paraphrase', 'silent'].includes(r.status)) errors.push(`${w}.${mode}: bad status`);
-      needIds(`${w}.${mode}`, r.sources);
-      if (r.status === 'paraphrase' && !/not an ancient text/i.test(r.paraphrase || '')) errors.push(`${w}.${mode}: paraphrase must say it is not an ancient text`);
-      if (r.second) needIds(`${w}.${mode}.second`, r.second.sources);
-    }
-    sc.interpret.options.forEach((o, i) => needIds(`${w} interpretation ${i}`, o.sources));
+D.STATIONS.forEach((st) => {
+  (st.more || []).forEach((id) => need(`station ${st.id} more`, id));
+  if (!['story', 'interpret'].includes(st.passage)) {
+    if (!st.notes || !st.notes.length) errors.push(`station ${st.id}: a featured passage needs close-reading notes`);
+    checkNotes(`station ${st.id}`, st.passage, st.notes);
   }
+  if (!st.takeaway) errors.push(`station ${st.id}: no takeaway`);
+});
+for (const [k, s] of Object.entries(D.STORIES)) {
+  checkNotes(`story ${k} response`, s.response.passage, s.response.notes);
+  if (s.response.first) need(`story ${k}`, s.response.first);
+  checkNotes(`story ${k} interpretation`, s.interpret.passage, s.interpret.notes);
+  s.interpret.options.forEach((o, i) => need(`story ${k} option ${i}`, o.passage));
+  if (!['polis', 'royal', 'private'].includes(s.sprite)) errors.push(`story ${k}: unknown sprite`);
 }
-walk('ERAS', D.ERAS);
-Object.values(D.ERAS).forEach((e) => e.sources.forEach((id) => used.add(id)));
+D.ANSWER.stages.forEach(([, , id]) => need('ANSWER stages', id));
 
-/* sources referenced from the canvas scene and the app */
-for (const f of ['js/scene.js', 'js/app.js']) {
-  const t = readFileSync(join(root, f), 'utf8');
-  for (const m of t.matchAll(/source:\s*(?:S\.era === 'archaic' \? )?'([a-z0-9.\-]+)'(?: : '([a-z0-9.\-]+)')?/g)) {
-    [m[1], m[2]].filter(Boolean).forEach((id) => { used.add(id); if (!S[id]) errors.push(`${f}: unknown source ${id}`); });
-  }
-  for (const m of t.matchAll(/(?:badge|quoteBlock)\('([a-z0-9.\-]+)'\)/g)) { used.add(m[1]); if (!S[m[1]]) errors.push(`${f}: unknown source ${m[1]}`); }
-  for (const m of t.matchAll(/(archaic|roman): '([a-z]+-[a-z0-9.\-]+)'/g)) { used.add(m[2]); if (!S[m[2]]) errors.push(`${f}: unknown source ${m[2]}`); }
-}
-for (const id of Object.keys(S)) if (!used.has(id)) warnings.push(`source ${id} is defined but never shown`);
+/* ids referenced from the canvas (monument hotspots) */
+const sceneText = readFileSync(join(root, 'js/scene.js'), 'utf8');
+for (const m of sceneText.matchAll(/source: (?:S\.era === 'archaic' \? )?'([a-z0-9.\-]+)'(?: : '([a-z0-9.\-]+)')?/g)) [m[1], m[2]].filter(Boolean).forEach((id) => need('scene.js', id));
 
-/* 4: nomenclature in the app's own text (quotations are verbatim and exempt) */
+/* 4: nomenclature in our own text */
 const ROMAN = ['Jupiter', 'Jove', 'Minerva', 'Juno', 'Mercury', 'Hercules', 'Ulysses', 'Venus', 'Mars', 'Neptune', 'Bacchus', 'Diana', 'Vulcan', 'Ceres', 'Proserpina', 'Pluto', 'Latona', 'Phoebus', 'Aesculapius', 'Cupid', 'Saturn', 'Vesta'];
-function ownText() {
-  const parts = [];
-  const strip = (o) => {
-    if (typeof o === 'string') parts.push(o);
-    else if (Array.isArray(o)) o.forEach(strip);
-    else if (o && typeof o === 'object') for (const [k, v] of Object.entries(o)) if (k !== 'quote') strip(v);
-  };
-  strip(D.STATIONS); strip(D.SCENARIOS); strip(D.ERAS); strip(D.PETITIONERS); strip(D.MODES); strip(D.ABOUT);
-  for (const s of Object.values(S)) parts.push(s.context, s.speaker || '', s.work);
-  parts.push(readFileSync(join(root, 'index.html'), 'utf8'));
-  // quoted phrases inside our own prose are allowed: drop “…” spans before checking
-  return parts.join('\n').replace(/“[^”]*”/g, ' ');
-}
-const own = ownText();
-for (const name of ROMAN) if (new RegExp(`\\b${name}\\b`).test(own)) errors.push(`Roman/Latin name "${name}" in the app's own text`);
-if (/\bthe\s+Greeks\s+believed\b|\bGreeks\s+believed\b/i.test(own)) errors.push('essentialist phrase "the Greeks believed" in the app\'s own text');
+const parts = [];
+const strip = (o) => {
+  if (typeof o === 'string') parts.push(o);
+  else if (Array.isArray(o)) o.forEach(strip);
+  else if (o && typeof o === 'object') for (const [k, v] of Object.entries(o)) if (k !== 'quote' && k !== 'phrase') strip(v);
+};
+strip([D.PROJECT, D.STORIES, D.STATIONS, D.ANSWER, D.REFLECTION]);
+for (const s of Object.values(S)) parts.push(s.context, s.speaker || '');
+parts.push(readFileSync(join(root, 'index.html'), 'utf8'));
+const own = parts.join('\n').replace(/“[^”]*”/g, ' ');
+for (const name of ROMAN) if (new RegExp(`\\b${name}\\b`).test(own)) errors.push(`Roman/Latin name "${name}" in the site's own text`);
+if (/\bGreeks\s+believed\b/i.test(own)) errors.push('essentialist phrase "the Greeks believed" in the site\'s own text');
 
-/* 4b: every modern work in the bibliography is actually cited in the text */
-const allOwn = JSON.stringify([D.STATIONS, D.SCENARIOS, D.ABOUT]);
+/* 5: modern works cited */
+const allOwn = JSON.stringify([D.PROJECT, D.STORIES, D.STATIONS, D.ANSWER]) + Object.values(S).map((s) => s.context).join(' ');
 for (const [k, b] of Object.entries(B)) {
   if (b.group !== 'modern') continue;
   const surname = b.html.split(',')[0].replace(/<[^>]+>/g, '').trim();
-  const year = (b.html.match(/(19|20)\d\d/) || [''])[0];
-  if (!allOwn.includes(surname) || !allOwn.includes(year)) errors.push(`modern work ${k} (${surname} ${year}) is listed in Works Cited but never cited in the text`);
+  if (!allOwn.includes(surname)) errors.push(`modern work ${k} (${surname}) is in Works Cited but never cited in the text`);
 }
 
-/* 5: assets and relative paths */
+/* 6: assets */
 const html = readFileSync(join(root, 'index.html'), 'utf8');
 for (const m of html.matchAll(/(?:src|href)="([^"#]+)"/g)) {
   const p = m[1];
-  if (/^(https?:)?\/\//.test(p)) { errors.push(`index.html loads an external resource: ${p}`); continue; }
-  if (p.startsWith('/')) errors.push(`index.html uses an absolute path (breaks on a GitHub Pages subpath): ${p}`);
+  if (/^(https?:)?\/\//.test(p)) errors.push(`index.html loads an external resource: ${p}`);
+  else if (p.startsWith('/')) errors.push(`index.html uses an absolute path: ${p}`);
   else if (!existsSync(join(root, p))) errors.push(`index.html references a missing file: ${p}`);
 }
-if (!existsSync(join(root, '.nojekyll'))) warnings.push('.nojekyll is missing (GitHub Pages may run Jekyll)');
+if (!existsSync(join(root, '.nojekyll'))) warnings.push('.nojekyll is missing');
 
-/* report */
-const nS = Object.keys(S).length, nB = Object.keys(B).length;
-console.log(`Checked ${nS} primary-source passages, ${nB} bibliography entries, ${D.STATIONS.length} stations, ${Object.values(D.SCENARIOS).reduce((a, o) => a + Object.keys(o).length, 0)} scenarios.`);
+/* 7 */
+for (const id of Object.keys(S)) if (!used.has(id)) warnings.push(`source ${id} is defined but never shown`);
+
+console.log(`Checked ${Object.keys(S).length} passages, ${Object.keys(B).length} bibliography entries, ${D.STATIONS.length} stations, ${Object.keys(D.STORIES).length} stories.`);
 warnings.forEach((w) => console.log('warning: ' + w));
 errors.forEach((e) => console.log('ERROR: ' + e));
 if (errors.length) { console.log(`\n${errors.length} error(s), ${warnings.length} warning(s).`); process.exit(1); }

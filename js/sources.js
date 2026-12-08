@@ -3,8 +3,7 @@
  *
  * Each quotation was checked word for word against the public-domain
  * translations in the Perseus Digital Library's canonical-greekLit TEI files
- * (github.com/PerseusDL/canonical-greekLit) or, for Suetonius and Diodorus,
- * against Bill Thayer's LacusCurtius transcriptions of the Loeb editions.
+ * (github.com/PerseusDL/canonical-greekLit).
  * Stephanus pages for Plutarch were located in the Perseus Greek text, which
  * carries the page markers. See docs/SOURCES.md for the verification log.
  *
@@ -29,23 +28,11 @@ window.DELPHI = window.DELPHI || {};
 
   DELPHI.SOURCES = {
     /* ───────────────────────── Herodotus ───────────────────────── */
-    'hdt-1.46': {
-      cite: 'Hdt. 1.46.3', author: 'Herodotus', work: 'Histories', date: '5th c. BCE', bib: 'godley',
-      quote: 'His intent in sending was to test the knowledge of the oracles, so that, if they were found to know the truth, he might send again and ask if he should undertake an expedition against the Persians.',
-      context: 'Croesus of Lydia, worried by the rise of Persia, sends envoys to several Greek oracles and to Ammon in Libya before he asks his real question.',
-      url: HDT('1.46')
-    },
     'hdt-1.47': {
       cite: 'Hdt. 1.47', author: 'Herodotus', work: 'Histories', date: '5th c. BCE', bib: 'godley', verse: true,
       quote: '[T]hey were to keep track of the time from the day they left Sardis, and on the hundredth day inquire of the oracles what Croesus, king of Lydia, son of Alyattes, was doing then; then they were to write down whatever the oracles answered and bring the reports back to him. […] But at Delphi, no sooner had the Lydians entered the hall to inquire of the god and asked the question with which they were entrusted, than the Pythian priestess uttered the following hexameter verses:\n\n“I know the number of the grains of sand and the extent of the sea,\nAnd understand the mute and hear the voiceless.\nThe smell has come to my senses of a strong-shelled tortoise\nBoiling in a cauldron together with a lamb\'s flesh,\nUnder which is bronze and over which is bronze.”',
       context: 'The test question. The Lydian envoys enter “the hall” and the answer comes before they finish asking; Herodotus gives it as hexameter verse.',
       url: HDT('1.47')
-    },
-    'hdt-1.48': {
-      cite: 'Hdt. 1.48', author: 'Herodotus', work: 'Histories', date: '5th c. BCE', bib: 'godley',
-      quote: 'Having written down this inspired utterance of the Pythian priestess, the Lydians went back to Sardis. […] when he read the Delphian message, he acknowledged it with worship and welcome, considering Delphi as the only true place of divination, because it had discovered what he himself had done. For after sending his envoys to the oracles, he had thought up something which no conjecture could discover […]: namely, he had cut up a tortoise and a lamb, and then boiled them in a cauldron of bronze covered with a lid of the same.',
-      context: 'The response travels as a written text. Croesus, not the envoys, is the one who reads and judges it.',
-      url: HDT('1.48')
     },
     'hdt-1.50': {
       cite: 'Hdt. 1.50.3', author: 'Herodotus', work: 'Histories', date: '5th c. BCE', bib: 'godley',
@@ -71,23 +58,11 @@ window.DELPHI = window.DELPHI || {};
       context: '“The right of first consulting” translates promanteia: generous donors could be moved to the head of the queue.',
       url: HDT('1.54')
     },
-    'hdt-1.55': {
-      cite: 'Hdt. 1.55', author: 'Herodotus', work: 'Histories', date: '5th c. BCE', bib: 'godley', verse: true,
-      quote: 'After his gifts to the Delphians, Croesus made a third inquiry of the oracle […] and the question which he asked was whether his sovereignty would be of long duration. To this the Pythian priestess answered as follows:\n\n“When the Medes have a mule as king,\nJust then, tender-footed Lydian, by the stone-strewn Hermus\nFlee and do not stay, and do not be ashamed to be a coward.”',
-      context: 'A verse response built on a riddle. Croesus takes the impossible image (a mule as king) as a guarantee.',
-      url: HDT('1.55')
-    },
     'hdt-1.91': {
       cite: 'Hdt. 1.91', author: 'Herodotus', work: 'Histories', date: '5th c. BCE', bib: 'godley',
       quote: '“No one may escape his lot, not even a god. […] But as to the oracle that was given to him, Croesus is wrong to complain concerning it. For Loxias declared to him that if he led an army against the Persians, he would destroy a great empire. Therefore he ought, if he had wanted to plan well, to have sent and asked whether the god spoke of Croesus\' or of Cyrus\' empire. But he did not understood what was spoken, or make further inquiry: for which now let him blame himself. […] For that mule was in fact Cyrus, who was the son of two parents not of the same people […]” This was the answer of the priestess to the Lydians. They carried it to Sardis and told Croesus, and when he heard it, he confessed that the sin was not the god\'s, but his.',
       context: 'After Croesus falls to Cyrus, the Pythia answers his complaint in prose and puts the failure on the interpreter. (“understood” is the Perseus text\'s spelling, kept as printed.)',
       url: HDT('1.91')
-    },
-    'hdt-5.62': {
-      cite: 'Hdt. 5.62.2–3', author: 'Herodotus', work: 'Histories', date: '5th c. BCE', bib: 'godley',
-      quote: '[The Alcmeonidae] hired themselves to the Amphictyons for the building of the temple at Delphi which exists now but was not there yet then. Since they were wealthy and like their fathers men of reputation, they made the temple more beautiful than the model showed. In particular, whereas they had agreed to build the temple of tufa, they made its front of Parian marble.',
-      context: 'An exiled Athenian family wins favour at Delphi by over-delivering on the temple that replaced the one burnt in 548/7 BCE.',
-      url: HDT('5.62')
     },
     'hdt-5.63': {
       cite: 'Hdt. 5.63.1', author: 'Herodotus', work: 'Histories', date: '5th c. BCE', bib: 'godley',
@@ -147,20 +122,6 @@ window.DELPHI = window.DELPHI || {};
     },
 
     /* ─────────────── Plutarch, De Pythiae oraculis (Babbitt) ─────────────── */
-    'pyth-394e': {
-      cite: 'Plut. De Pyth. or. 394e', author: 'Plutarch', work: 'De Pythiae oraculis (The Oracles at Delphi No Longer Given in Verse)', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Basilocles, opening the dialogue',
-      quote: 'You people have kept it up till well into the evening, Philinus, escorting the foreign visitor around among the statues and votive offerings.',
-      context: 'The whole dialogue is staged as a walk up the Sacred Way past the monuments.',
-      url: PYTH('1')
-    },
-    'pyth-395a': {
-      cite: 'Plut. De Pyth. or. 395a–b', author: 'Plutarch', work: 'De Pythiae oraculis', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Philinus, the narrator',
-      quote: 'The guides were going through their prearranged programme, paying no heed to us who begged that they would cut short their harangues and their expounding of most of the inscriptions. […] He did, however, admire the patina of the bronze, for it bore no resemblance to verdigris or rust, but the bronze was smooth and shining with a deep blue tinge, so that it gave an added touch to the sea-captains (for he had begun his sight-seeing with them), as they stood there with the true complexion of the sea and its deepest depths.',
-      context: 'Professional guides recite the inscriptions. The bronze “sea-captains” are the Spartan admirals\' monument that Pausanias also describes.',
-      url: PYTH('2')
-    },
     'pyth-397a': {
       cite: 'Plut. De Pyth. or. 397a', author: 'Plutarch', work: 'De Pythiae oraculis', date: 'c. 100 CE', bib: 'babbitt-v',
       speaker: 'Sarapion, a speaker in the dialogue',
@@ -174,41 +135,6 @@ window.DELPHI = window.DELPHI || {};
       quote: 'As a matter of fact, the voice is not that of a god, nor the utterance of it, nor the diction, nor the metre, but all these are the woman\'s; he puts into her mind only the visions, and creates a light in her soul in regard to the future; for inspiration is precisely this.',
       context: 'The core of this dialogue\'s theory of inspiration: Apollo supplies the vision, and the Pythia supplies every word.',
       url: PYTH('7')
-    },
-    'pyth-399f': {
-      cite: 'Plut. De Pyth. or. 399f', author: 'Plutarch', work: 'De Pythiae oraculis', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Philinus, the narrator',
-      quote: 'While we were looking at the bronze palm-tree in the treasure-house of the Corinthians, the only one of their votive offerings that is still left, the frogs and water-snakes, wrought in metal about its base, caused much wonder to Diogenianus, and naturally to ourselves as well.',
-      context: 'By c. 100 CE the Corinthian treasury, which once held Lydian gold, keeps only this bronze palm.',
-      url: PYTH('12')
-    },
-    'pyth-400d': {
-      cite: 'Plut. De Pyth. or. 400d–e', author: 'Plutarch', work: 'De Pythiae oraculis', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Philinus, the narrator',
-      quote: 'Sarapion asked the guides why it is that they call the treasure-house, not the house of Cypselus the donor, but the house of the Corinthians. […] we heard them say earlier that when the despotism was overthrown, the Corinthians wished to inscribe both the golden statue at Olympia and the treasure-house here with the name of their city, and the people of Delphi accordingly granted this as being a fair request, and gave their consent […]',
-      context: 'A building\'s name is political property: after the tyranny fell, the city took the tyrant\'s dedication for itself, with Delphi\'s consent.',
-      url: PYTH('13')
-    },
-    'pyth-400f': {
-      cite: 'Plut. De Pyth. or. 400f–401a', author: 'Plutarch', work: 'De Pythiae oraculis', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Philinus, the narrator',
-      quote: 'When we had passed the house of the Acanthians and Brasidas, the guide pointed out to us the site where iron spits of Rhodopis the courtesan were once placed […]. Look up there and behold among the generals and kings Mnesaretê wrought in gold, who, as Crates said, stands as a trophy to the licentiousness of the Greeks.',
-      context: 'Private dedicants, including two famous courtesans, shared the Sacred Way with generals and kings. (Mnesaretê is Phrynê.)',
-      url: PYTH('14')
-    },
-    'pyth-403f': {
-      cite: 'Plut. De Pyth. or. 403f–404a', author: 'Plutarch', work: 'De Pythiae oraculis', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Theon, a speaker in the dialogue',
-      quote: 'Some of the oracles even to-day come out in metre, one of which an affair has made famous. There is in Phocis a shrine of Heracles the Womanhater, and it is the custom that the man who is appointed to the priesthood shall have no association with a woman within the year. […] a young man […] did the forbidden thing. Frightened and perturbed in consequence, he resorted at once to the oracle and asked the god about his sin, whether there were any way to obtain forgiveness or to expiate it; and he received this response:\n\nAll things that must be doth the god condone.',
-      context: 'A verse response from Plutarch\'s own time, given to a private individual “only a few years ago.” Verse had become rare, not extinct.',
-      url: PYTH('20')
-    },
-    'pyth-404b': {
-      cite: 'Plut. De Pyth. or. 404b', author: 'Plutarch', work: 'De Pythiae oraculis', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Theon, a speaker in the dialogue',
-      quote: '[T]he body makes use of many instruments and […] the soul makes use of this very body and its members; moreover, the soul is created to be the instrument of God, and the virtue of an instrument is to conform as exactly as possible to the purpose of the agent that employs it […] but to present this, not in the form in which it was existent in its creator, uncontaminated, unaffected, and faultless, but combined with much that is alien to this.',
-      context: 'The Pythia as an instrument: the god\'s meaning always arrives mixed with the nature of the medium.',
-      url: PYTH('21')
     },
     'pyth-404d': {
       cite: 'Plut. De Pyth. or. 404d–e', author: 'Plutarch', work: 'De Pythiae oraculis', date: 'c. 100 CE', bib: 'babbitt-v',
@@ -224,57 +150,8 @@ window.DELPHI = window.DELPHI || {};
       context: 'The Pythia of c. 100 CE: a Delphian woman from a poor farming family, chosen for her blameless life rather than any learning.',
       url: PYTH('22')
     },
-    'pyth-406e': {
-      cite: 'Plut. De Pyth. or. 406e–f', author: 'Plutarch', work: 'De Pythiae oraculis', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Theon, a speaker in the dialogue',
-      quote: 'The god put an end to having his prophetic priestess call her own citizens fire-blazers, the Spartans snake-devourers, men mountain-roamers, and rivers mountain-engorgers. When he had taken away from the oracles epic versification, strange words, circumlocutions, and vagueness, he had thus made them ready to talk to his consultants as the laws talk to States, or as kings meet with common people, or as pupils listen to teachers, since he adapted the language to what was intelligible and convincing.',
-      context: 'Why verse gave way to prose, in this speaker\'s account: language changed, and the god adapted.',
-      url: PYTH('24')
-    },
-    'pyth-407b': {
-      cite: 'Plut. De Pyth. or. 407b', author: 'Plutarch', work: 'De Pythiae oraculis', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Theon, a speaker in the dialogue',
-      quote: 'Moreover, there was the oft-repeated tale that certain men with a gift for poetry were wont to sit about close by the shrine waiting to catch the words spoken, and then weaving about them a fabric of extempore hexameters or other verses or rhythms as containers, so to speak, for the oracles.',
-      context: 'Note the framing: an “oft-repeated tale”, not a description of current practice.',
-      url: PYTH('25')
-    },
-    'pyth-407d': {
-      cite: 'Plut. De Pyth. or. 407d–f', author: 'Plutarch', work: 'De Pythiae oraculis', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Theon, a speaker in the dialogue',
-      quote: 'I should not, therefore, be surprised if there were times when there was need of double entendre, indirect statement, and vagueness for the people of ancient days. As a matter of fact, this or that man assuredly did not go down to consult the oracle about the purchase of a slave or about business. No, powerful States and kings and despots, who cherished no moderate designs, used to appeal to the god regarding their course of action; and it was not to the advantage of those concerned with the oracle to vex and provoke these men […]. There were naturally some things which it was well that despots should fail to understand and enemies should not learn beforehand. About these, therefore, he put a cloak of intimations and ambiguities which concealed the communication so far as others were concerned, but did not escape the persons involved nor mislead those that had need to know and who gave their minds to the matter.',
-      context: 'Ambiguity explained as protection for the oracle\'s human staff when the petitioners were powerful states and kings.',
-      url: PYTH('26')
-    },
-    'pyth-408b': {
-      cite: 'Plut. De Pyth. or. 408b–c', author: 'Plutarch', work: 'De Pythiae oraculis', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Theon, a speaker in the dialogue',
-      quote: 'There is, in fact, profound peace and tranquillity; war has ceased, there are no wanderings of peoples, no civil strifes, no despotisms […]. Where there is nothing complicated or secret or terrible, but the interrogations are on slight and commonplace matters, like the hypothetical questions in school: if one ought to marry, or to start on a voyage, or to make a loan; and the most important consultations on the part of States concern the yield from crops, the increase of herds, and public health — to clothe such things in verse, to devise circumlocutions, and to foist strange words upon inquiries that call for a simple short answer is the thing done by an ambitious pedant embellishing an oracle to enhance his repute.',
-      context: 'What people asked in the Roman Imperial period, according to this speaker, and why plain prose suits those questions.',
-      url: PYTH('28')
-    },
-    'pyth-408e': {
-      cite: 'Plut. De Pyth. or. 408e–f', author: 'Plutarch', work: 'De Pythiae oraculis', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Theon, a speaker in the dialogue',
-      quote: '[…] he can accept and admire the maxims of the Wise Men inscribed here, Know thyself and Avoid extremes, because of their conciseness especially […]. And as for the language of the prophetic priestess, just as the mathematicians call the shortest of lines between two points a straight line, so her language makes no bend nor curve nor doubling nor equivocation, but is straight in relation to the truth […]',
-      context: 'The temple maxims used as an argument for the plain prose oracles of Plutarch\'s day.',
-      url: PYTH('29')
-    },
-    'pyth-409a': {
-      cite: 'Plut. De Pyth. or. 409a–c', author: 'Plutarch', work: 'De Pythiae oraculis', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Theon, a speaker in the dialogue',
-      quote: 'On the contrary, it has filled the oracular shrine with votive offerings and gifts from barbarians and Greeks, and has adorned it with beautiful buildings and embellishments provided by the Amphictyonic Council. You yourselves, of course, see many additions in the form of buildings not here before and many restored that were dilapidated and in ruins. […] It is true that I feel kindly toward myself in so far as my zeal or services may have furthered these matters with the co-operation of Polycrates and Petraeus […]',
-      context: 'A sanctuary being rebuilt around 100 CE. The speaker claims a part in the work.',
-      url: PYTH('29')
-    },
 
     /* ─────────────── Plutarch, De defectu oraculorum (Babbitt) ─────────────── */
-    'def-414b': {
-      cite: 'Plut. De def. or. 414b–c', author: 'Plutarch', work: 'De defectu oraculorum (The Obsolescence of Oracles)', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'A speaker in the dialogue',
-      quote: 'But when Greece, since God so willed, had grown strong in cities and the place was thronged with people, they used to employ two prophetic priestesses who were sent down in turn; and a third was appointed to be held in reserve. But to-day there is one priestess and we do not complain, for she meets every need.',
-      context: 'The oracle\'s staffing shrinks with demand: three Pythias in busier times, one around 100 CE.',
-      url: DEF('8')
-    },
     'def-432d': {
       cite: 'Plut. De def. or. 432d–e', author: 'Plutarch', work: 'De defectu oraculorum', date: 'c. 100 CE', bib: 'babbitt-v',
       speaker: 'Lamprias, a speaker in the dialogue',
@@ -288,13 +165,6 @@ window.DELPHI = window.DELPHI || {};
       quote: '[…] the significance of the libations poured over the victims and the refusal to give responses unless the whole victim from the hoofjoints up is seized with a trembling and quivering, as the libation is poured over it? Shaking the head is not enough, as in other sacrifices, but the tossing and quivering must extend to all parts of the animal alike accompanied by a tremulous sound; and unless this takes place they say that the oracle is not functioning, and do not even bring in the prophetic priestess.',
       context: 'The preliminary sacrifice decided whether a consultation could happen at all.',
       url: DEF('46')
-    },
-    'def-437b': {
-      cite: 'Plut. De def. or. 437a–b', author: 'Plutarch', work: 'De defectu oraculorum', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Lamprias, a speaker in the dialogue',
-      quote: 'In the case of the goat, they say, cold water gives positive proof; for indifference and immobility against being suddenly wet is not characteristic of a soul in a normal state.',
-      context: 'The test animal was a goat, sprinkled with cold water.',
-      url: DEF('49')
     },
     'def-437c': {
       cite: 'Plut. De def. or. 437c', author: 'Plutarch', work: 'De defectu oraculorum', date: 'c. 100 CE', bib: 'babbitt-v',
@@ -320,18 +190,6 @@ window.DELPHI = window.DELPHI || {};
     },
 
     /* ───────────────────────── Pausanias ───────────────────────── */
-    'paus-10.5.5': {
-      cite: 'Paus. 10.5.5', author: 'Pausanias', work: 'Description of Greece', date: '2nd c. CE', bib: 'jones-paus',
-      quote: 'From here the high road to Delphi becomes both steeper and more difficult for the walker. Many and different are the stories told about Delphi, and even more so about the oracle of Apollo. For they say that in the earliest times the oracular seat belonged to Earth, who appointed as prophetess at it Daphnis, one of the nymphs of the mountain.',
-      context: 'Pausanias opens his Delphi section by admitting the traditions conflict.',
-      url: PAUS('10.5.5')
-    },
-    'paus-10.5.7': {
-      cite: 'Paus. 10.5.7', author: 'Pausanias', work: 'Description of Greece', date: '2nd c. CE', bib: 'jones-paus',
-      quote: 'I have heard too that shepherds feeding their flocks came upon the oracle, were inspired by the vapor, and prophesied as the mouthpiece of Apollo. The most prevalent view, however, is that Phemonoe was the first prophetess of the god, and first sang in hexameter verse.',
-      context: 'A vapour story, reported as hearsay (“I have heard”) beside a rival tradition.',
-      url: PAUS('10.5.7')
-    },
     'paus-10.5.9': {
       cite: 'Paus. 10.5.9–13', author: 'Pausanias', work: 'Description of Greece', date: '2nd c. CE', bib: 'jones-paus',
       quote: 'They say that the most ancient temple of Apollo was made of laurel, the branches of which were brought from the laurel in Tempe. […] The fourth temple was made by Trophonius and Agamedes; the tradition is that it was made of stone. It was burnt down in the archonship of Erxicleides at Athens, in the first year of the fifty-eighth Olympiad, when Diognetus of Crotona was victorious. The modern temple was built for the god by the Amphictyons from the sacred treasures, and the architect was one Spintharus of Corinth.',
@@ -380,35 +238,17 @@ window.DELPHI = window.DELPHI || {};
       context: '“Used to be”: by Pausanias\'s day the Lydian gold Herodotus saw there was gone.',
       url: PAUS('10.13.5')
     },
-    'paus-10.16.3': {
-      cite: 'Paus. 10.16.3', author: 'Pausanias', work: 'Description of Greece', date: '2nd c. CE', bib: 'jones-paus',
-      quote: 'What is called the Omphalus (Navel) by the Delphians is made of white marble, and is said by the Delphians to be the center of all the earth. Pindar in one of his odes supports their view.',
-      context: 'Pausanias lists this marble omphalos among the monuments he passes before he reaches the temple.',
-      url: PAUS('10.16.3')
-    },
     'paus-10.24.1': {
       cite: 'Paus. 10.24.1', author: 'Pausanias', work: 'Description of Greece', date: '2nd c. CE', bib: 'jones-paus',
       quote: 'In the fore-temple at Delphi are written maxims useful for the life of men, inscribed by those whom the Greeks say were sages. […] These sages, then, came to Delphi and dedicated to Apollo the celebrated maxims, “Know thyself,” and “Nothing in excess.”',
       context: 'The fore-temple is the pronaos. Pausanias names seven sages and swaps Myson of Chenae for Periander, following Plato.',
       url: PAUS('10.24.1')
     },
-    'paus-10.24.4': {
-      cite: 'Paus. 10.24.4–5', author: 'Pausanias', work: 'Description of Greece', date: '2nd c. CE', bib: 'jones-paus',
-      quote: 'In the temple has been built an altar of Poseidon, because Poseidon too possessed in part the most ancient oracle. There are also images of two Fates; but in place of the third Fate there stand by their side Zeus, Guide of Fate, and Apollo, Guide of Fate. Here you may behold the hearth on which the priest of Apollo killed Neoptolemus, the son of Achilles. […] Not far from the hearth has been dedicated a chair of Pindar. The chair is of iron, and on it they say Pindar sat whenever he came to Delphi, and there composed his songs to Apollo.',
-      context: 'The inside of the temple, as a visitor of the 2nd century CE could see it.',
-      url: PAUS('10.24.4')
-    },
     'paus-10.24.5': {
       cite: 'Paus. 10.24.5', author: 'Pausanias', work: 'Description of Greece', date: '2nd c. CE', bib: 'jones-paus',
       quote: 'Into the innermost part of the temple there pass but few, but there is dedicated in it another image of Apollo, made of gold.',
       context: 'Pausanias did not describe the adyton from the inside, or chose not to.',
       url: PAUS('10.24.5')
-    },
-    'paus-10.24.7': {
-      cite: 'Paus. 10.24.7', author: 'Pausanias', work: 'Description of Greece', date: '2nd c. CE', bib: 'jones-paus',
-      quote: 'Coming back to the temple after seeing the stone, you come to the spring called Cassotis. […] It is said that the water of this Cassotis sinks under the ground, and inspires the women in the shrine of the god.',
-      context: 'Pausanias\'s explanation of inspiration is water, not vapour, and he reports it as “it is said.”',
-      url: PAUS('10.24.7')
     },
 
     /* ───────────────────────── Strabo ───────────────────────── */
@@ -425,33 +265,12 @@ window.DELPHI = window.DELPHI || {};
       url: STRABO('9.3.6')
     },
 
-    /* ───────────────────────── Diodorus ───────────────────────── */
-    'diod-16.26': {
-      cite: 'Diod. Sic. 16.26.1–5', author: 'Diodorus Siculus', work: 'Library of History', date: '1st c. BCE', bib: 'sherman-diod',
-      quote: 'It is said that in ancient times goats discovered the oracular shrine, on which account even to this day the Delphians use goats preferably when they consult the oracle. […] There is a chasm at this place where now is situated what is known as the “forbidden” sanctuary […]. And for her a contrivance was devised which she could safely mount, then become inspired and give prophecies to those who so desired. And this contrivance has three supports and hence was called a tripod […]',
-      context: 'An origin legend (“it is said”) for the goats, the chasm, and the tripod.',
-      url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/16B*.html'
-    },
-    'diod-16.26.6': {
-      cite: 'Diod. Sic. 16.26.6', author: 'Diodorus Siculus', work: 'Library of History', date: '1st c. BCE', bib: 'sherman-diod',
-      quote: 'It is said that in ancient times virgins delivered the oracles […]. In more recent times, however, people say that Echecrates the Thessalian, having arrived at the shrine and beheld the virgin who uttered the oracle, became enamoured of her […] and that the Delphians because of this deplorable occurrence passed a law that in future a virgin should no longer prophesy but that an elderly woman of fifty should declare the oracles and that she should be dressed in the costume of a virgin […]',
-      context: 'The sources disagree on the Pythia\'s age. Diodorus says a woman of fifty dressed as a maiden; Plutarch\'s speaker calls the Pythia of his day “the maiden”.',
-      url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/16B*.html'
-    },
-
     /* ───────────────────────── Drama and philosophy ───────────────────────── */
     'eur-ion-91': {
       cite: 'Eur. Ion 91–97', author: 'Euripides', work: 'Ion', date: 'late 5th c. BCE', bib: 'coleridge-eur',
       speaker: 'Ion, the young temple servant',
       quote: '[…] there on the holy tripod sits the Delphian priestess, chanting to the ears of Hellas in numbers loud, whate\'er Apollo doth proclaim. Ye Delphians, votaries of Phoebus, away! to Castalia\'s gushing fount as silver clear, and, when ye have bathed you in its waters pure, enter the shrine […]',
       context: 'A tragedy, not a temple manual. Ion orders the Delphian temple staff, not visiting petitioners, to bathe at Castalia.',
-      url: scaife('urn:cts:greekLit:tlg0006.tlg010.perseus-eng2:82')
-    },
-    'eur-ion-82': {
-      cite: 'Eur. Ion 82–89', author: 'Euripides', work: 'Ion', date: 'late 5th c. BCE', bib: 'coleridge-eur',
-      speaker: 'Ion, at sunrise',
-      quote: 'Lo! the sun-god is e\'en now turning towards the earth his chariot-car resplendent; before yon fire the stars retire to night\'s mysterious gloom from forth the firmament; the peaks of Parnassus, where no man may set foot, are all ablaze and hail the car of day for mortal\'s service.',
-      context: 'The play opens at dawn at the temple. The Archaic scene uses this morning light; the Roman scene uses the evening of Plutarch\'s dialogue.',
       url: scaife('urn:cts:greekLit:tlg0006.tlg010.perseus-eng2:82')
     },
     'eur-ion-226': {
@@ -479,23 +298,9 @@ window.DELPHI = window.DELPHI || {};
       cite: 'Pl. Prt. 343a–b', author: 'Plato', work: 'Protagoras', date: '4th c. BCE', bib: 'lamb-plato',
       speaker: 'Socrates',
       quote: 'Such men were Thales of Miletus, Pittacus of Mytilene, Bias of Priene, Solon of our city, Cleobulus of Lindus, Myson of Chen, and, last of the traditional seven, Chilon of Sparta. […] they assembled together and dedicated these as the first-fruits of their lore to Apollo in his Delphic temple, inscribing there those maxims which are on every tongue—Know thyself and Nothing overmuch.',
-      context: 'The oldest of the three accounts of the maxims used here. Each translator renders the second maxim differently.',
+      context: 'Plato\'s account of the maxims, about five centuries before Pausanias\'s. Lamb translates the second maxim “Nothing overmuch”; Jones\'s Pausanias has “Nothing in excess.”',
       url: scaife('urn:cts:greekLit:tlg0059.tlg022.perseus-eng2:343')
     },
-
-    /* ───────────────────────── Roman biography ───────────────────────── */
-    'suet-ner-40': {
-      cite: 'Suet. Ner. 40.3', author: 'Suetonius', work: 'Life of Nero', date: 'early 2nd c. CE', bib: 'rolfe-suet',
-      quote: 'And after consulting the oracle at Delphi and being told that he must look out for the seventy-third year, assuming that he would die only at that period, and taking no account of Galba\'s years, he felt so confident not only of old age, but also of unbroken and unusual good fortune […].',
-      context: 'A Roman emperor\'s consultation, reported in prose. The misreading follows the same pattern as Croesus\'s, five centuries later.',
-      url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Nero*.html'
-    },
-    'suet-galba-23': {
-      cite: 'Suet. Galb. 23.1', author: 'Suetonius', work: 'Life of Galba', date: 'early 2nd c. CE', bib: 'rolfe-suet',
-      quote: 'He met his end in the seventy-third year of his age and the seventh month of his reign.',
-      context: 'Galba succeeded Nero in 68 CE. Read against Nero 40.3, this is the “seventy-third year” the oracle meant.',
-      url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Galba*.html'
-    }
   };
 
   /* Full bibliographic entries. Classics abbreviations follow the
@@ -521,10 +326,6 @@ window.DELPHI = window.DELPHI || {};
       group: 'ancient', tr: 'H. L. Jones', abbr: 'Strabo',
       html: 'Strabo. <i>The Geography of Strabo</i>. Translated by Horace Leonard Jones. 8 vols. Loeb Classical Library. Cambridge, MA: Harvard University Press; London: William Heinemann, 1917–1932. (Books 8–9 are in vol. 4, LCL 196, 1927.) Quoted from the Perseus Digital Library text.'
     },
-    'sherman-diod': {
-      group: 'ancient', tr: 'C. L. Sherman', abbr: 'Diod. Sic.',
-      html: 'Diodorus Siculus. <i>Library of History</i>, vol. 7: Books 15.20–16.65. Translated by Charles L. Sherman. Loeb Classical Library. Cambridge, MA: Harvard University Press; London: William Heinemann, 1952. Quoted from Bill Thayer\'s LacusCurtius transcription.'
-    },
     'coleridge-eur': {
       group: 'ancient', tr: 'E. P. Coleridge', abbr: 'Eur. Ion',
       html: 'Euripides. <i>Ion</i>. In <i>The Plays of Euripides</i>, translated by Edward P. Coleridge, vol. 1. London: George Bell and Sons, 1906. Quoted from the Perseus Digital Library text; line numbers follow the Greek.'
@@ -536,10 +337,6 @@ window.DELPHI = window.DELPHI || {};
     'lamb-plato': {
       group: 'ancient', tr: 'W. R. M. Lamb', abbr: 'Pl. Prt.',
       html: 'Plato. <i>Protagoras</i>. In <i>Plato in Twelve Volumes</i>, vol. 2, translated by W. R. M. Lamb. Loeb Classical Library. Cambridge, MA: Harvard University Press; London: William Heinemann, 1924. Quoted from the Perseus Digital Library text.'
-    },
-    'rolfe-suet': {
-      group: 'ancient', tr: 'J. C. Rolfe', abbr: 'Suet. Ner.',
-      html: 'Suetonius. <i>The Lives of the Caesars</i>. Translated by J. C. Rolfe. 2 vols. Loeb Classical Library. Cambridge, MA: Harvard University Press; London: William Heinemann, 1914. Quoted from Bill Thayer\'s LacusCurtius transcription.'
     },
 
     /* Modern scholarship (details confirmed against publisher, Crossref, or library records) */
@@ -592,10 +389,6 @@ window.DELPHI = window.DELPHI || {};
     'perseus': {
       group: 'digital',
       html: 'Perseus Digital Library, ed. Gregory R. Crane. Tufts University. Texts consulted in the canonical-greekLit TEI repository, https://github.com/PerseusDL/canonical-greekLit, and readable at https://scaife.perseus.org.'
-    },
-    'lacus': {
-      group: 'digital',
-      html: 'Thayer, Bill, ed. <i>LacusCurtius</i>. University of Chicago. https://penelope.uchicago.edu/Thayer/E/home.html (transcriptions of the Loeb Suetonius and Diodorus).'
     },
     'ocd-abbr': {
       group: 'digital',
