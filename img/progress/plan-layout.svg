@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="15" fill="#1E1B18">
+  <title>Screen layout sketch</title>
+  <rect width="960" height="580" fill="#FBF8F2"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B85D3B"/></marker>
+  </defs>
+  <g fill="none" stroke="#1E1B18" stroke-width="2">
+    <rect x="20" y="20" width="700" height="540" rx="6"/>
+    <rect x="20" y="20" width="700" height="48" rx="6"/>
+    <rect x="20" y="68" width="385" height="492"/>
+    <rect x="405" y="68" width="315" height="492"/>
+  </g>
+  <!-- header -->
+  <text x="36" y="50" font-weight="700">TITLE (pixel font)</text>
+  <rect x="560" y="31" width="148" height="26" rx="4" fill="#B85D3B"/>
+  <text x="634" y="49" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Sources &amp; Works Cited</text>
+  <!-- left stage -->
+  <text x="36" y="92" font-weight="700" fill="#8E3F22">LEFT · ~55% · the sanctuary</text>
+  <rect x="36" y="104" width="353" height="228" fill="#E6DEC8" stroke="#1E1B18" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="212" y="196" text-anchor="middle" font-weight="600">Pixel-art map (canvas)</text>
+  <text x="212" y="218" text-anchor="middle" font-size="13">mountain · spring · Sacred Way · temple</text>
+  <text x="212" y="238" text-anchor="middle" font-size="13">walking visitor sprite, 5 clickable stops</text>
+  <text x="212" y="258" text-anchor="middle" font-size="13">outside: daylight → adyton: torchlight</text>
+  <g font-size="13" text-anchor="middle">
+    <g fill="#fff" stroke="#1E1B18" stroke-width="1.5">
+      <rect x="36" y="346" width="62" height="32" rx="4"/><rect x="108" y="346" width="62" height="32" rx="4"/><rect x="180" y="346" width="62" height="32" rx="4"/><rect x="252" y="346" width="62" height="32" rx="4"/><rect x="324" y="346" width="65" height="32" rx="4"/>
+    </g>
+    <text x="67" y="367">I</text><text x="139" y="367">II</text><text x="211" y="367">III</text><text x="283" y="367">IV</text><text x="356" y="367">V</text>
+  </g>
+  <text x="36" y="398" font-size="13">station rail: jump to any stop</text>
+  <rect x="36" y="410" width="353" height="132" fill="none" stroke="#1E1B18" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="48" y="434" font-weight="600">Controls</text>
+  <text x="48" y="458" font-size="13">ERA: Archaic–Classical | Roman Imperial</text>
+  <text x="48" y="480" font-size="13">PETITIONER: city envoy | royal | private</text>
+  <text x="48" y="502" font-size="13">DELIVERY: ambiguous verse | plain prose</text>
+  <text x="48" y="528" font-size="12" fill="#8E3F22">(cut in the rebuild)</text>
+  <!-- right pane -->
+  <text x="421" y="92" font-weight="700" fill="#8E3F22">RIGHT · ~45% · reading pane</text>
+  <g fill="#F4EFE6" stroke="#1E1B18" stroke-width="1.5">
+    <rect x="421" y="104" width="283" height="58" rx="3"/>
+    <rect x="421" y="174" width="283" height="112" rx="3"/>
+    <rect x="421" y="298" width="283" height="96" rx="3"/>
+    <rect x="421" y="406" width="283" height="40" rx="3"/>
+    <rect x="421" y="458" width="283" height="84" rx="3"/>
+  </g>
+  <text x="433" y="128" font-weight="600">Station heading</text>
+  <rect x="433" y="138" width="70" height="16" rx="3" fill="#EADFC9" stroke="#C99A45"/><text x="468" y="150" text-anchor="middle" font-size="11">§ Paus. …</text>
+  <rect x="510" y="138" width="70" height="16" rx="3" fill="#EADFC9" stroke="#C99A45"/><text x="545" y="150" text-anchor="middle" font-size="11">§ Hdt. …</text>
+  <text x="433" y="198" font-weight="600">Ancient passage</text>
+  <text x="433" y="220" font-size="13">quoted word for word from a</text>
+  <text x="433" y="238" font-size="13">published translation</text>
+  <text x="433" y="262" font-size="13" font-family="Georgia, serif" font-style="italic">“…”</text>
+  <text x="433" y="322" font-weight="600">Explanation</text>
+  <text x="433" y="344" font-size="13">what the passage shows,</text>
+  <text x="433" y="362" font-size="13">tied to specific authors</text>
+  <text x="433" y="431" font-weight="600">▶ Action (wash, ask, decide…)</text>
+  <text x="433" y="482" font-weight="600">Next / Back</text>
+  <text x="433" y="504" font-size="13">progress through the five stops</text>
+  <!-- overlays -->
+  <g font-size="14">
+    <rect x="740" y="120" width="176" height="150" rx="5" fill="#F4EFE6" stroke="#B85D3B" stroke-width="2" stroke-dasharray="7 4"/>
+    <text x="752" y="146" font-weight="700">Source drawer</text>
+    <text x="752" y="170" font-size="13">opens from any § badge</text>
+    <text x="752" y="190" font-size="13">· full passage</text>
+    <text x="752" y="210" font-size="13">· author, work, translator</text>
+    <text x="752" y="230" font-size="13">· link to Perseus</text>
+    <rect x="740" y="320" width="176" height="150" rx="5" fill="#F4EFE6" stroke="#B85D3B" stroke-width="2" stroke-dasharray="7 4"/>
+    <text x="752" y="346" font-weight="700">Works Cited</text>
+    <text x="752" y="370" font-size="13">opens from the header</text>
+    <text x="752" y="390" font-size="13">· ancient sources +</text>
+    <text x="752" y="410" font-size="13">  translations</text>
+    <text x="752" y="430" font-size="13">· modern scholarship</text>
+  </g>
+  <path d="M582 146 C650 146 690 170 736 180" fill="none" stroke="#B85D3B" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M710 40 C958 34 960 300 905 317" fill="none" stroke="#B85D3B" stroke-width="2" marker-end="url(#a)"/>
+</svg>

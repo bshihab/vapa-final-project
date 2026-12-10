@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1E1B18">
+  <title>Flow after the rebuild</title>
+  <rect width="960" height="470" fill="#FBF8F2"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1E1B18"/></marker>
+  </defs>
+  <!-- start -->
+  <rect x="20" y="150" width="170" height="130" rx="6" fill="#F4EFE6" stroke="#1E1B18" stroke-width="2"/>
+  <text x="105" y="178" text-anchor="middle" font-weight="700">Start</text>
+  <text x="105" y="204" text-anchor="middle" font-size="13">research question</text>
+  <text x="105" y="224" text-anchor="middle" font-size="13">+ my argument</text>
+  <text x="105" y="256" text-anchor="middle" font-size="12" fill="#8E3F22">fortune-teller, or more?</text>
+  <!-- stories -->
+  <text x="330" y="40" text-anchor="middle" font-weight="700" fill="#8E3F22">Choose one story (Herodotus)</text>
+  <g fill="#fff" stroke="#1E1B18" stroke-width="1.5">
+    <rect x="240" y="60" width="180" height="70" rx="6"/>
+    <rect x="240" y="180" width="180" height="70" rx="6"/>
+    <rect x="240" y="300" width="180" height="70" rx="6"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="330" y="88" font-weight="600">Athens, 480 BCE</text><text x="330" y="110" font-size="12">“wooden wall” · Hdt. 7.140–143</text>
+    <text x="330" y="208" font-weight="600">King Croesus</text><text x="330" y="230" font-size="12">“a great empire” · Hdt. 1.46–91</text>
+    <text x="330" y="328" font-weight="600">Glaucus of Sparta</text><text x="330" y="350" font-size="12">a false oath · Hdt. 6.86</text>
+  </g>
+  <g stroke="#1E1B18" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <path d="M192 200 C215 160 220 110 236 98"/><path d="M192 215 L236 215"/><path d="M192 230 C215 270 220 320 236 332"/>
+    <path d="M422 95 C450 110 460 180 476 200"/><path d="M422 215 L476 215"/><path d="M422 335 C450 320 460 250 476 230"/>
+  </g>
+  <!-- five stops -->
+  <rect x="480" y="60" width="250" height="310" rx="6" fill="#F4EFE6" stroke="#1E1B18" stroke-width="2"/>
+  <text x="605" y="88" text-anchor="middle" font-weight="700">Five stops</text>
+  <g font-size="13">
+    <text x="498" y="116">I · Castalian Spring</text>
+    <text x="498" y="140">II · Sacred Way</text>
+    <text x="498" y="164">III · Temple porch</text>
+    <text x="498" y="188">IV · Adyton: ask the Pythia</text>
+    <text x="498" y="212">V · Back home: what did it mean?</text>
+  </g>
+  <line x1="498" y1="230" x2="712" y2="230" stroke="#C99A45" stroke-width="1.5"/>
+  <text x="605" y="254" text-anchor="middle" font-size="13" font-weight="600" fill="#8E3F22">at every stop</text>
+  <g font-size="13">
+    <text x="498" y="280">1. do one thing (wash, look, ask…)</text>
+    <text x="498" y="304">2. read ONE ancient passage closely:</text>
+    <text x="514" y="324">numbered phrases + notes</text>
+    <text x="498" y="348">3. “What this shows”</text>
+  </g>
+  <path d="M732 215 L776 215" stroke="#1E1B18" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <!-- answer -->
+  <rect x="780" y="120" width="160" height="190" rx="6" fill="#F4EFE6" stroke="#1E1B18" stroke-width="2"/>
+  <text x="860" y="148" text-anchor="middle" font-weight="700">My answer</text>
+  <g font-size="13" text-anchor="middle">
+    <text x="860" y="176">each stop → evidence</text>
+    <text x="860" y="200">conclusion</text>
+    <text x="860" y="224">what scholars say</text>
+    <text x="860" y="248">limits of the sources</text>
+  </g>
+  <!-- footer -->
+  <rect x="20" y="400" width="920" height="50" rx="6" fill="#EADFC9" stroke="#C99A45" stroke-width="1.5"/>
+  <text x="480" y="430" text-anchor="middle" font-weight="600">Cut: era / petitioner / verse–prose toggles, Roman-period scenes, journey log, screenshot mode</text>
+</svg>
