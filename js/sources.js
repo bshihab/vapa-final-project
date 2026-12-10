@@ -37,7 +37,7 @@ window.DELPHI = window.DELPHI || {};
     'hdt-1.50': {
       cite: 'Hdt. 1.50.3', author: 'Herodotus', work: 'Histories', date: '5th c. BCE', bib: 'godley',
       quote: 'He also had a figure of a lion made of refined gold, weighing ten talents. When the temple of Delphi was burnt, this lion fell from the ingots which were the base on which it stood; and now it is in the treasury of the Corinthians, but weighs only six talents and a half, for the fire melted away three and a half talents.',
-      context: 'One of Croesus\'s offerings. Herodotus saw it, damaged by the temple fire, in the Corinthian treasury on the Sacred Way.',
+      context: 'One of Croesus\'s offerings. It first stood in the temple; after the fire, Herodotus says it was “now” in the Corinthian treasury on the Sacred Way.',
       url: HDT('1.50')
     },
     'hdt-1.51': {
@@ -235,7 +235,7 @@ window.DELPHI = window.DELPHI || {};
     'paus-10.13.5': {
       cite: 'Paus. 10.13.5', author: 'Pausanias', work: 'Description of Greece', date: '2nd c. CE', bib: 'jones-paus',
       quote: 'The Dorians of Corinth too built a treasury, where used to be stored the gold from Lydia.',
-      context: '“Used to be”: by Pausanias\'s day the Lydian gold Herodotus saw there was gone.',
+      context: '“Used to be”: by Pausanias\'s day the Lydian gold that Herodotus places there was gone.',
       url: PAUS('10.13.5')
     },
     'paus-10.24.1': {
@@ -383,6 +383,10 @@ window.DELPHI = window.DELPHI || {};
     'scott-2014': {
       group: 'modern',
       html: 'Scott, Michael. <i>Delphi: A History of the Center of the Ancient World</i>. Princeton: Princeton University Press, 2014.'
+    },
+    'ocd-delphic-oracle': {
+      group: 'modern',
+      html: 'Sourvinou-Inwood, Christiane, and Michael C. Scott (rev.). “Delphic Oracle.” In <i>The Oxford Classical Dictionary</i>, online ed. Oxford: Oxford University Press. Published online 30 July 2015; revised 26 October 2017. https://doi.org/10.1093/acrefore/9780199381135.013.2080'
     },
 
     /* Digital resources */

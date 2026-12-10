@@ -67,6 +67,23 @@ for (const [k, s] of Object.entries(D.STORIES)) {
 }
 D.ANSWER.stages.forEach(([, , id]) => need('ANSWER stages', id));
 
+/* the game's framing: every story and stop says who, where and what to do */
+for (const [k, s] of Object.entries(D.STORIES)) {
+  for (const f of ['role', 'ask', 'blurb', 'date']) if (!s[f]) errors.push(`story ${k}: missing ${f}`);
+  if (!s.home || !s.home.name || !s.home.marker || !s.home.scene || !s.home.where) errors.push(`story ${k}: home needs name, marker, scene, where`);
+  if (!s.interpret.frame) errors.push(`story ${k}: interpret needs a frame`);
+  walk(`story ${k} home`, s.home);
+}
+D.STATIONS.forEach((st) => {
+  if (!st.short) errors.push(`station ${st.id}: missing short label`);
+  if (st.passage !== 'interpret' && !st.where) errors.push(`station ${st.id}: missing map caption (where)`);
+  if (!['interpret'].includes(st.passage) && !st.action) errors.push(`station ${st.id}: missing action`);
+  if (!['story', 'interpret'].includes(st.passage) && !st.did) errors.push(`station ${st.id}: missing did`);
+});
+/* {{term}} markers must have a glossary entry */
+const glossText = JSON.stringify([D.PROJECT, D.STORIES, D.STATIONS, D.ANSWER]);
+for (const m of glossText.matchAll(/\{\{([^}]+)\}\}/g)) if (!D.GLOSSARY || !D.GLOSSARY[m[1]]) errors.push(`glossary: no entry for {{${m[1]}}}`);
+
 /* ids referenced from the canvas (monument hotspots) */
 const sceneText = readFileSync(join(root, 'js/scene.js'), 'utf8');
 for (const m of sceneText.matchAll(/source: (?:S\.era === 'archaic' \? )?'([a-z0-9.\-]+)'(?: : '([a-z0-9.\-]+)')?/g)) [m[1], m[2]].filter(Boolean).forEach((id) => need('scene.js', id));

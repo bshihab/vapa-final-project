@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip" href="#reading">Skip to the reading pane</a>
+  <a class="skip" href="#reading-body">Skip to the reading pane</a>
 
   <header class="topbar">
     <div class="brand">
@@ -17,28 +17,27 @@
       <span class="brand-sub">CC 303 · Introduction to Classical Mythology</span>
     </div>
     <nav class="topnav" aria-label="Main">
-      <button type="button" class="nav-btn" id="nav-start">Start</button>
-      <button type="button" class="nav-btn" id="nav-answer">My answer</button>
       <button type="button" class="nav-btn nav-primary" id="nav-works">Sources &amp; Works Cited</button>
     </nav>
   </header>
 
   <main class="layout">
     <section class="stage" aria-label="Map of the sanctuary">
+      <div class="who" id="who"></div>
       <div class="canvas-wrap" id="canvas-wrap">
-        <canvas id="scene" aria-label="Pixel-art map of the Sanctuary of Apollo at Delphi. Click a numbered marker or use the buttons below to move between stations."></canvas>
+        <canvas id="scene" aria-label="Pixel-art picture of the current stop. Objects marked with a sparkle can be clicked to read their source."></canvas>
         <div id="tooltip" class="tooltip" role="status" hidden></div>
+        <div class="caption" id="caption"></div>
       </div>
-      <ol class="stepper" id="stepper" aria-label="Pages"></ol>
-      <div class="navrow">
-        <button type="button" class="nav-step" id="prev">← Back</button>
-        <button type="button" class="act" id="act" hidden></button>
-        <button type="button" class="nav-step nav-next" id="next">Next →</button>
-      </div>
-      <p class="story-line" id="story-line"></p>
+      <nav aria-label="Your route">
+        <ol class="journey" id="journey"></ol>
+      </nav>
     </section>
 
-    <section class="reading" id="reading" tabindex="-1" aria-live="polite" aria-label="Reading pane"></section>
+    <section class="reading" id="reading" aria-label="Reading pane">
+      <div class="reading-body" id="reading-body" tabindex="-1"></div>
+      <nav class="pager" id="pager" aria-label="Back and next"></nav>
+    </section>
   </main>
 
   <aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="drawer-title" role="dialog">
