@@ -78,7 +78,7 @@ window.DELPHI = window.DELPHI || {};
     },
     'hdt-6.86c': {
       cite: 'Hdt. 6.86γ', author: 'Herodotus', work: 'Histories', date: '5th c. BCE', bib: 'godley', verse: true,
-      speaker: 'The Spartan king Leutychides, telling a story at Athens',
+      speaker: 'Leutychides',
       quote: 'Glaucus journeyed to Delphi to question the oracle. When he asked the oracle whether he should seize the money under oath, the Pythian priestess threatened him in these verses:\n\nGlaucus son of Epicydes, it is more profitable now\nTo prevail by your oath and seize the money.\nSwear, for death awaits even the man who swears true.\nBut Oath has a son, nameless; he is without hands\nOr feet, but he pursues swiftly, until he catches\nAnd destroys all the family and the entire house.\nThe line of a man who swears true is better later on.\n\nWhen Glaucus heard this, he entreated the god to pardon him for what he had said. The priestess answered that to tempt the god and to do the deed had the same effect.',
       context: 'A private consultation, set “three generations” before Leutychides told it. Perseus numbers this section 6.86C; printed editions often use 6.86γ.',
       url: HDT('6.86C')
@@ -124,28 +124,28 @@ window.DELPHI = window.DELPHI || {};
     /* ─────────────── Plutarch, De Pythiae oraculis (Babbitt) ─────────────── */
     'pyth-397a': {
       cite: 'Plut. De Pyth. or. 397a', author: 'Plutarch', work: 'De Pythiae oraculis', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Sarapion, a speaker in the dialogue',
+      speaker: 'Sarapion',
       quote: 'Before long we shall be finding fault with the prophetic priestess because she does not speak in purer tones than Glaucê, who sings to the lyre, and because she is not perfumed and clad in purple when she goes down into the inner shrine, and does not burn upon the altar cassia or ladanum or frankincense, but only laurel and barley meal.',
       context: 'An incidental detail: the Pythia goes down into the inner shrine, and only laurel and barley meal are burnt there.',
       url: PYTH('6')
     },
     'pyth-397c': {
       cite: 'Plut. De Pyth. or. 397c', author: 'Plutarch', work: 'De Pythiae oraculis', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Theon, a speaker in the dialogue',
+      speaker: 'Theon',
       quote: 'As a matter of fact, the voice is not that of a god, nor the utterance of it, nor the diction, nor the metre, but all these are the woman\'s; he puts into her mind only the visions, and creates a light in her soul in regard to the future; for inspiration is precisely this.',
       context: 'The core of this dialogue\'s theory of inspiration: Apollo supplies the vision, and the Pythia supplies every word.',
       url: PYTH('7')
     },
     'pyth-404d': {
       cite: 'Plut. De Pyth. or. 404d–e', author: 'Plutarch', work: 'De Pythiae oraculis', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Theon, a speaker in the dialogue',
+      speaker: 'Theon',
       quote: 'I imagine that you are familiar with the saying found in Heracleitus to the effect that the Lord whose prophetic shrine is at Delphi neither tells nor conceals, but indicates. Add to these words, which are so well said, the thought that the god of this place employs the prophetic priestess for men\'s ears just as the sun employs the moon for men\'s eyes.',
       context: 'Heraclitus\'s fragment (c. 500 BCE), preserved here: the oracle “indicates” and leaves the meaning to the hearer. (Babbitt prints “Heraeleitus”, an obvious misprint for Heracleitus, corrected here.)',
       url: PYTH('21')
     },
     'pyth-405c': {
       cite: 'Plut. De Pyth. or. 405c–d', author: 'Plutarch', work: 'De Pythiae oraculis', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Theon, a speaker in the dialogue',
+      speaker: 'Theon',
       quote: 'Even so the maiden who now serves the god here was born of as lawful and honourable wedlock as anyone, and her life has been in all respects proper; but, having been brought up in the home of poor peasants, she brings nothing with her as the result of technical skill or of any other expertness or faculty, as she goes down into the shrine.',
       context: 'The Pythia of c. 100 CE: a Delphian woman from a poor farming family, chosen for her blameless life rather than any learning.',
       url: PYTH('22')
@@ -154,7 +154,7 @@ window.DELPHI = window.DELPHI || {};
     /* ─────────────── Plutarch, De defectu oraculorum (Babbitt) ─────────────── */
     'def-432d': {
       cite: 'Plut. De def. or. 432d–e', author: 'Plutarch', work: 'De defectu oraculorum', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Lamprias, a speaker in the dialogue',
+      speaker: 'Lamprias',
       quote: 'But the prophetic current and breath is most divine and holy, whether it issue by itself through the air or come in the company of running waters; for when it is instilled into the body, it creates in souls an unaccustomed and unusual temperament, the peculiarity of which it is hard to describe with exactness […]',
       context: 'The “breath” (pneuma) theory, offered as one speaker\'s hypothesis in a philosophical dialogue.',
       url: DEF('40')
@@ -168,26 +168,20 @@ window.DELPHI = window.DELPHI || {};
     },
     'def-437c': {
       cite: 'Plut. De def. or. 437c', author: 'Plutarch', work: 'De defectu oraculorum', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Lamprias, a speaker in the dialogue',
+      speaker: 'Lamprias',
       quote: 'It is a fact that the room in which they seat those who would consult the god is filled, not frequently or with any regularity, but as it may chance from time to time, with a delightful fragrance coming on a current of air which bears it towards the worshippers, as if its source were in the holy of holies […]',
       context: 'Petitioners are seated in a separate room. The speaker cites as witnesses “many foreigners and all the officials and servants at the shrine.”',
       url: DEF('50')
     },
     'def-438a': {
       cite: 'Plut. De def. or. 438a–c', author: 'Plutarch', work: 'De defectu oraculorum', date: 'c. 100 CE', bib: 'babbitt-v',
-      speaker: 'Lamprias, a speaker in the dialogue',
+      speaker: 'Lamprias',
       quote: 'She went down into the oracle unwillingly, they say, and halfheartedly; and at her first responses it was at once plain from the harshness of her voice that she was not responding properly; she was like a labouring ship and was filled with a mighty and baleful spirit. Finally she became hysterical and with a frightful shriek rushed towards the exit and threw herself down, with the result that not only the members of the deputation fled, but also the oracle-interpreter Nicander and those holy men that were present. However, after a little, they went in and took her up, still conscious; and she lived on for a few days.',
       context: 'The priests had pressed on although the victim had not trembled properly. The popular retelling has her die on the spot, but here she “lived on for a few days.” An “oracle-interpreter” (prophetes) and “holy men” were present.',
       url: DEF('51')
     },
 
     /* ─────────────── Plutarch, An seni respublica gerenda sit (Fowler) ─────────────── */
-    'anseni-792f': {
-      cite: 'Plut. An seni 792f', author: 'Plutarch', work: 'An seni respublica gerenda sit (Whether an Old Man Should Engage in Public Affairs)', date: 'c. 100 CE', bib: 'fowler-x',
-      quote: 'Now surely you know that I have been serving the Pythian Apollo for many Pythiads, but you would not say: Plutarch, you have done enough sacrificing, marching in processions, and dancing in choruses, and now that you are older it is time to put off the garland and to desert the oracle on account of your age.',
-      context: 'Plutarch in his own voice: he held a priesthood at Delphi for many four-year Pythian cycles.',
-      url: scaife('urn:cts:greekLit:tlg0007.tlg117.perseus-eng3:17')
-    },
 
     /* ───────────────────────── Pausanias ───────────────────────── */
     'paus-10.5.9': {
@@ -268,28 +262,28 @@ window.DELPHI = window.DELPHI || {};
     /* ───────────────────────── Drama and philosophy ───────────────────────── */
     'eur-ion-91': {
       cite: 'Eur. Ion 91–97', author: 'Euripides', work: 'Ion', date: 'late 5th c. BCE', bib: 'coleridge-eur',
-      speaker: 'Ion, the young temple servant',
+      speaker: 'Ion',
       quote: '[…] there on the holy tripod sits the Delphian priestess, chanting to the ears of Hellas in numbers loud, whate\'er Apollo doth proclaim. Ye Delphians, votaries of Phoebus, away! to Castalia\'s gushing fount as silver clear, and, when ye have bathed you in its waters pure, enter the shrine […]',
       context: 'A tragedy, not a temple manual. Ion orders the Delphian temple staff, not visiting petitioners, to bathe at Castalia.',
       url: scaife('urn:cts:greekLit:tlg0006.tlg010.perseus-eng2:82')
     },
     'eur-ion-226': {
       cite: 'Eur. Ion 226–229', author: 'Euripides', work: 'Ion', date: 'late 5th c. BCE', bib: 'coleridge-eur',
-      speaker: 'Ion, to the chorus of visiting Athenian women',
+      speaker: 'Ion',
       quote: 'If ye have offered a sacrificial cake before the shrine and have aught ye wish to ask Phoebus, approach the altar; but enter not the inmost sanctuary, save ye have sacrificed sheep.',
       context: 'The cake is the pelanos. Entry to the inner temple is conditional on sacrifice.',
       url: scaife('urn:cts:greekLit:tlg0006.tlg010.perseus-eng2:226')
     },
     'eur-ion-414': {
       cite: 'Eur. Ion 414–416', author: 'Euripides', work: 'Ion', date: 'late 5th c. BCE', bib: 'coleridge-eur',
-      speaker: 'Ion, answering the Athenian king Xuthus',
+      speaker: 'Ion',
       quote: 'I serve outside the shrine, others within, who stand near the tripod, even the noblest of the Delphians chosen by lot, sir stranger.',
       context: 'Euripides puts Delphian nobles, chosen by lot, beside the tripod during a consultation.',
       url: scaife('urn:cts:greekLit:tlg0006.tlg010.perseus-eng2:414')
     },
     'aesch-eum-29': {
       cite: 'Aesch. Eum. 29–33', author: 'Aeschylus', work: 'Eumenides', date: '458 BCE', bib: 'smyth-aesch',
-      speaker: 'The Pythia, in the play\'s prologue',
+      speaker: 'The Pythia',
       quote: '[…] and then I take my seat as prophetess upon my throne. And may they allow me now to have the best fortune, far better than on my previous entrances. And if there are any from among the Hellenes here, let them enter, in turn, by lot, as is the custom. For I prophesy as the god leads.',
       context: 'A dramatic Pythia describing the order of consultation: by lot, “as is the custom.”',
       url: scaife('urn:cts:greekLit:tlg0085.tlg007.perseus-eng2:1')
@@ -313,10 +307,6 @@ window.DELPHI = window.DELPHI || {};
     'babbitt-v': {
       group: 'ancient', tr: 'F. C. Babbitt', abbr: 'Plut. De Pyth. or.; Plut. De def. or.',
       html: 'Plutarch. <i>Moralia</i>, vol. 5: <i>Isis and Osiris. The E at Delphi. The Oracles at Delphi No Longer Given in Verse. The Obsolescence of Oracles</i>. Translated by Frank Cole Babbitt. Loeb Classical Library 306. Cambridge, MA: Harvard University Press; London: William Heinemann, 1936. Quoted from the Perseus Digital Library text; Stephanus pages located in the Perseus Greek text.'
-    },
-    'fowler-x': {
-      group: 'ancient', tr: 'H. N. Fowler', abbr: 'Plut. An seni',
-      html: 'Plutarch. <i>Moralia</i>, vol. 10. Translated by Harold North Fowler. Loeb Classical Library. Cambridge, MA: Harvard University Press; London: William Heinemann, 1936. (<i>An seni respublica gerenda sit</i>.) Quoted from the Perseus Digital Library text.'
     },
     'jones-paus': {
       group: 'ancient', tr: 'W. H. S. Jones', abbr: 'Paus.',

@@ -26,7 +26,6 @@ const LACUS = 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/';
 const FILES = {
   'godley': [GH + 'tlg0016/tlg001/tlg0016.tlg001.perseus-eng2.xml'],
   'babbitt-v': [GH + 'tlg0007/tlg091/tlg0007.tlg091.perseus-eng3.xml', GH + 'tlg0007/tlg092/tlg0007.tlg092.perseus-eng3.xml'],
-  'fowler-x': [GH + 'tlg0007/tlg117/tlg0007.tlg117.perseus-eng3.xml'],
   'jones-paus': [GH + 'tlg0525/tlg001/tlg0525.tlg001.perseus-eng2.xml'],
   'jones-strabo': [GH + 'tlg0099/tlg001/tlg0099.tlg001.perseus-eng3.xml'],
   'coleridge-eur': [GH + 'tlg0006/tlg010/tlg0006.tlg010.perseus-eng2.xml'],

@@ -262,7 +262,7 @@ DELPHI.Scene = (function () {
     for (let x = 246; x < 292; x++) { const y = Math.round(178 + (292 - x) * 0.17); R(g, x, y, 1, 4, pathCol); P(g, x, y + 4, edge); }
     R(g, 284, 160, 6, 20, pathCol);
 
-    // theatre (4th c. BCE and later; absent from the 480 BCE scene)
+    // theater (4th c. BCE and later; absent from the 480 BCE scene)
     if (era === 'roman') {
       for (let r = 0; r < 6; r++) {
         const y = 92 + r * 2, x0 = 36 + r * 3, x1 = 98 - r * 3;
@@ -964,7 +964,7 @@ DELPHI.Scene = (function () {
     // you, seated in the consultants' room, facing the adyton
     g.drawImage(petitionerSprite(S.pet, 0, true), 252, 126);
     S.particles.forEach((p) => { if (p.view === 'int') P(g, p.x, p.y, particleColor(p)); });
-    // speech: small pulses travelling from the Pythia toward you
+    // speech: small pulses traveling from the Pythia toward you
     if (speaking) {
       const k = (now - S.fx.speak) / 4000;
       for (let i = 0; i < 4; i++) {

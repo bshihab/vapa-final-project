@@ -347,15 +347,11 @@
   function openSource(id) {
     const s = src(id);
     if (!s) return;
-    const bib = D.BIBLIOGRAPHY[s.bib];
     $('#drawer-title').textContent = s.cite;
     $('#drawer-body').innerHTML =
-      '<dl class="meta"><dt>Author</dt><dd>' + esc(s.author) + ' (' + esc(s.date) + ')</dd>' +
-      '<dt>Work</dt><dd><i>' + esc(s.work) + '</i></dd>' +
-      (s.speaker ? '<dt>Speaker</dt><dd>' + esc(s.speaker) + '</dd>' : '') + '</dl>' +
+      '<p class="byline">' + byline(s) + '</p>' +
       '<blockquote class="quote">' + esc(s.quote) + '</blockquote>' +
       '<p>' + esc(s.context) + '</p>' +
-      '<p class="bib"><strong>Translation:</strong> ' + (bib ? bib.html : '') + '</p>' +
       (s.url ? '<p><a class="ext-link" href="' + esc(s.url) + '" target="_blank" rel="noopener">Read it in context online ↗</a></p>' : '');
     const dr = $('#drawer');
     if (!dr.classList.contains('open')) lastFocus = document.activeElement;

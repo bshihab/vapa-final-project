@@ -3,7 +3,7 @@
  * stations, and the closing answer.
  *
  * Inline markers of the form [[source-id]] become clickable citation badges.
- * Each station centres on ONE ancient passage, read closely: every `notes`
+ * Each station centers on ONE ancient passage, read closely: every `notes`
  * phrase must appear word for word in that passage (tools/check.mjs enforces it).
  *
  * Rules (see CLAUDE.md): Greek names only; no "the Greeks believed"; nothing is
@@ -141,13 +141,13 @@ DELPHI.STATIONS = [
     pixel: 'I. THE SPRING',
     phase: 'Purification',
     where: 'Castalia, the spring in the ravine just outside the sanctuary wall. You are standing beside its basin.',
-    frame: 'Your visit begins outside the sanctuary, at the spring {{Castalia}}. Pausanias, a Greek travel writer, places it “on the right of the way” to the sanctuary [[paus-10.8.9]].',
+    frame: 'Your visit begins outside the sanctuary, at the spring {{Castalia}}. Pausanias places it “on the right of the way” to the sanctuary [[paus-10.8.9]].',
     action: 'Wash at the spring',
     did: 'You wash in the spring\'s water.',
     lead: 'No ancient source describes exactly what an ordinary visitor did here. The clearest evidence is Euripides\' play <i>Ion</i>, set at the temple at dawn, where the young temple servant Ion gives orders to the temple\'s own staff:',
     passage: 'eur-ion-91',
     notes: [
-      { phrase: 'there on the holy tripod sits the Delphian priestess', note: 'The whole day is organised around one woman, the {{Pythia}}, already in her seat.' },
+      { phrase: 'there on the holy tripod sits the Delphian priestess', note: 'The whole day is organized around one woman, the {{Pythia}}, already in her seat.' },
       { phrase: 'Ye Delphians, votaries of Phoebus', note: 'Ion is talking to the temple\'s own servants, not to visitors. (“Phoebus” here is Apollo.)' },
       { phrase: 'when ye have bathed you in its waters pure, enter the shrine', note: 'Washing comes before entering: purity is the condition for crossing into the god\'s space.' }
     ],
@@ -214,7 +214,7 @@ DELPHI.STATIONS = [
     frame: 'The {{adyton}} was the innermost room of the temple: “into the innermost part of the temple there pass but few” [[paus-10.24.5]]. In one of Herodotus\'s stories, the Athenian envoys “sat down in the inner hall” to wait [[hdt-7.140]]. The {{Pythia}} sat on a “high tripod” [[strabo-9.3.5]].',
     action: 'Put your question to the Pythia',
     passage: 'story',
-    takeaway: 'Whose words are these? Plutarch, a Greek writer who served as a priest at Delphi [[anseni-792f]], has a speaker in one of his dialogues put it plainly: “the voice is not that of a god, nor the utterance of it, nor the diction, nor the metre, but all these are the woman\'s” [[pyth-397c]]. The god gives a sign; a human voice gives it words. Plutarch wrote around 100 CE, and other sources add more human hands: Strabo says poets in the temple\'s service put prose answers into verse [[strabo-9.3.5]].',
+    takeaway: 'Whose words are these? A speaker in one of Plutarch\'s dialogues puts it plainly: “the voice is not that of a god, nor the utterance of it, nor the diction, nor the metre, but all these are the woman\'s” [[pyth-397c]]. The god gives a sign; a human voice gives it words. Plutarch wrote around 100 CE, and other sources add more human hands: Strabo says poets in the temple\'s service put prose answers into verse [[strabo-9.3.5]].',
     more: ['strabo-9.3.5', 'strabo-9.3.6', 'pyth-405c', 'pyth-397c']
   },
   {
@@ -226,7 +226,7 @@ DELPHI.STATIONS = [
     phase: 'What did it mean?',
     frame: 'The answer left the temple as a text. Envoys wrote it down [[hdt-7.142]] and carried it home, where people argued over what it meant.',
     passage: 'interpret',
-    takeaway: 'The early philosopher Heraclitus said it best: the god at Delphi “neither tells nor conceals, but indicates” [[pyth-404d]]. The oracle gave a sign. The people who received it decided what it meant, and they carried the consequences.',
+    takeaway: 'Heraclitus said it best: the god at Delphi “neither tells nor conceals, but indicates” [[pyth-404d]]. The oracle gave a sign. The people who received it decided what it meant, and they carried the consequences.',
     more: ['pyth-404d', 'hdt-5.63', 'hdt-6.66']
   }
 ];
@@ -238,7 +238,7 @@ DELPHI.GLOSSARY = {
   pronaos: 'Pronaos: the porch at the front of a Greek temple, before the main room.',
   adyton: 'Adyton: “not to be entered”, the inner room of the temple where the oracle was given.',
   Pythia: 'The Pythia: the woman who spoke Apollo\'s answers at Delphi, seated on the tripod.',
-  omphalos: 'Omphalos: “navel”, a carved stone marking Delphi as the centre of the world.',
+  omphalos: 'Omphalos: “navel”, a carved stone marking Delphi as the center of the world.',
   Loxias: 'Loxias: a title of Apollo, often used for him as the god of the oracle.'
 };
 
@@ -258,7 +258,7 @@ DELPHI.ANSWER = {
   conclusion: 'In these stories the god gives the sign, and people shape nearly everything around it: who gets access, the setting, the words, and above all the meaning. Herodotus\'s best stories are about reading. Themistocles\' close reading of one adjective wins the argument for fighting at sea, and Croesus loses his kingdom by not asking a second question. In Herodotus\'s telling, the oracle was less a fortune-teller than a test of interpretation. Fontenrose\'s doubts (below) do not weaken this; they sharpen it. If the most famous riddles grew in the retelling, then it was the storytellers, Herodotus among them, who made the oracle into a lesson about interpretation.',
   scholars: 'Modern scholars have argued over the same questions. The Oxford Classical Dictionary article on the oracle (Sourvinou-Inwood, revised by Scott) dates its beginnings to the end of the 9th century BCE and notes that it was consulted by cities as well as by individuals, as in these three stories. Parke and Wormell (1956) and Fontenrose (1978) collected the recorded responses. Fontenrose argued that the historically reliable ones are mostly plain statements, and that the famous riddles belong mainly to legend. Maurizio (1995) gives the Pythia herself the central role in producing the answers, and Maurizio (1997) points out that most oracles were passed on by word of mouth for at least a generation before anyone wrote them down, so they show what the communities who retold them believed, not necessarily what was said at Delphi. Bowden (2005) uses Athens\' known consultations of Delphi to argue that the gods were central to how democratic Athens made its decisions. Kindt (2016) studies the stories told about the oracle rather than the oracle itself, and Scott (2014) tells the sanctuary\'s whole history. Whether gases from the rock affected the Pythia is still disputed: de Boer et al. (2001) proposed ethylene rising along the faults; Etiope et al. (2006) found gas seeping there, but not ethylene at harmful levels; Piccardi et al. (2008) found no gas venting today and suggest emissions came in bursts after earthquakes; and Foster and Lehoux (2007) argue that the ethylene case is implausible.',
   how: 'I read the consultation stories in Herodotus (Books 1, 6 and 7) closely, then checked each stage of a visit against what Pausanias and Plutarch say about the sanctuary, and against Euripides\' <i>Ion</i>. Every quotation is copied word for word from a published English translation and checked against the Perseus Digital Library text of that translation.',
-  limits: 'Herodotus wrote stories, not records, and Plutarch and Pausanias wrote centuries after these events. Where the sources are silent the site says so. One step, the visitor washing at the spring, is my own inference and is labelled that way.'
+  limits: 'Herodotus wrote stories, not records, and Plutarch and Pausanias wrote centuries after these events. Where the sources are silent the site says so. One step, the visitor washing at the spring, is my own inference and is labeled that way.'
 };
 
 /* Reflection: written by the student. It appears on the site only once `text` is filled in.
