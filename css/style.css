@@ -62,6 +62,7 @@ button { font: inherit; cursor: pointer; }
   border: 1px solid #5A626A; border-radius: 4px; padding: 6px 12px; font-size: 14px;
 }
 .nav-btn:hover { border-color: var(--bronze); color: #fff; }
+a.nav-btn { text-decoration: none; display: inline-block; }
 .nav-primary { background: var(--terracotta); border-color: var(--terracotta); color: #fff; font-weight: 600; }
 .nav-primary:hover { background: var(--terracotta-dark); }
 

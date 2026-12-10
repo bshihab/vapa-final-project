@@ -112,7 +112,7 @@ for (const [k, b] of Object.entries(B)) {
 }
 
 /* 6: assets */
-const html = readFileSync(join(root, 'index.html'), 'utf8');
+const html = ['index.html', 'progress.html'].map((f) => readFileSync(join(root, f), 'utf8')).join('\n');
 for (const m of html.matchAll(/(?:src|href)="([^"#]+)"/g)) {
   const p = m[1];
   if (/^(https?:)?\/\//.test(p)) errors.push(`index.html loads an external resource: ${p}`);

@@ -57,6 +57,7 @@ modern work I used.
 
 ```
 index.html               page shell
+progress.html            progress log: screenshots of each version (images in img/progress/)
 css/style.css            layout and parchment theme
 js/content.js            my question, argument, three stories, five stops, glossary, answer
 js/sources.js            every quoted passage + the bibliography
