@@ -65,7 +65,7 @@ for (const [k, s] of Object.entries(D.STORIES)) {
   s.interpret.options.forEach((o, i) => need(`story ${k} option ${i}`, o.passage));
   if (!['polis', 'royal', 'private'].includes(s.sprite)) errors.push(`story ${k}: unknown sprite`);
 }
-D.ANSWER.stages.forEach(([, , id]) => need('ANSWER stages', id));
+D.ANSWER.stages.forEach(([, , ids]) => [].concat(ids).forEach((id) => need('ANSWER stages', id)));
 
 /* the game's framing: every story and stop says who, where and what to do */
 for (const [k, s] of Object.entries(D.STORIES)) {

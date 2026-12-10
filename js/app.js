@@ -288,7 +288,7 @@
     out.push('<p class="frame"><em>' + esc(P.question) + '</em></p>');
     A.paragraphs.forEach((p) => out.push('<p>' + rich(p) + '</p>'));
     out.push('<ol class="stages">' + A.stages.map(([h, t, id], i) =>
-      '<li><button type="button" class="stage-link" data-go="' + i + '"><span class="j-dot">' + roman(i + 1) + '</span>' + esc(h) + '</button> ' + esc(t) + ' ' + badge(id) + '</li>').join('') + '</ol>');
+      '<li><button type="button" class="stage-link" data-go="' + i + '"><span class="j-dot">' + roman(i + 1) + '</span>' + esc(h) + '</button> ' + esc(t) + ' ' + [].concat(id).map(badge).join(' ') + '</li>').join('') + '</ol>');
     out.push('<div class="takeaway"><h3>In short</h3><p>' + rich(A.conclusion) + '</p></div>');
     out.push('<h3>How I got there</h3><p>' + A.how + '</p>');
     out.push('<h3>What scholars say</h3><p>' + esc(A.scholars) + '</p>');

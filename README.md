@@ -32,19 +32,13 @@ and Next always pinned at its foot.
    **read one ancient passage closely**. I highlighted and numbered its key phrases, each with a
    short note (hovering a note lights up its words), followed by "What this shows".
 3. **My answer.** My position, how each stop supports it, what scholars say, and the limits of
-   the evidence. My reflection appears here once it is written (see below).
+   the evidence.
 
 Sparkling objects in the pictures can be clicked to read their source. Greek terms with a dotted
 underline (adyton, pronaos, omphalos …) show a definition on hover.
 
 Every § citation opens the full passage. **Sources & Works Cited** lists every translation and
 modern work I used.
-
-## My reflection (rubric criterion 4)
-
-I write it in my own words using [`docs/REFLECTION-NOTES.md`](docs/REFLECTION-NOTES.md), which has
-the prompts and the facts of how the project was built. Then I paste it into `js/content.js`
-under `DELPHI.REFLECTION.text` (one string per paragraph) and push.
 
 ## Run, check, publish
 
@@ -64,12 +58,11 @@ under `DELPHI.REFLECTION.text` (one string per paragraph) and push.
 ```
 index.html               page shell
 css/style.css            layout and parchment theme
-js/content.js            my question, argument, three stories, five stops, glossary, answer, reflection
+js/content.js            my question, argument, three stories, five stops, glossary, answer
 js/sources.js            every quoted passage + the bibliography
 js/scene.js              the pixel-art map, the adyton and the three home scenes, drawn in code
 js/pixelfont.js          5×7 pixel font for headings and map labels
 js/app.js                page flow, close-reading highlights, source drawer, Works Cited
 tools/                   build check, quote verifier, docs generator
 docs/SOURCES.md          my verification log
-docs/REFLECTION-NOTES.md prompts and build facts for my reflection
 ```
